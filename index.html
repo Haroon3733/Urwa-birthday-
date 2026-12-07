@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Urwa &#128151;</title>
+<style>
+:root{--pink:#f5a6c7;--deep:#a83f70;--cream:#fff8fb;--ink:#67344e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff3f8;color:var(--ink);font-family:Georgia,serif;overflow-x:hidden}
+section{min-height:100vh;padding:70px 20px;display:flex;align-items:center;justify-content:center;position:relative}
+.hero{background:radial-gradient(circle at 50% 30%,#fff 0,#ffe1ed 48%,#f8bfd6 100%);text-align:center;overflow:hidden}
+.wrap{width:min(760px,100%);margin:auto;text-align:center}
+.kicker{font:700 11px Arial;letter-spacing:4px;text-transform:uppercase;color:#bd6c91}
+h1{font-size:clamp(48px,12vw,90px);line-height:.98;color:#b84979;margin:22px 0}
+h2{font-size:clamp(32px,7vw,50px);color:#b84979;margin:12px 0 22px}
+p{font:16px/1.9 Arial,sans-serif;color:#80536a}
+.hero p{max-width:510px;margin:18px auto}
+button{border:0;border-radius:40px;padding:15px 25px;background:linear-gradient(100deg,#e779a5,#bd4d80);color:white;font-weight:700;cursor:pointer;box-shadow:0 9px 22px #b8497940;margin:10px}
+button.alt{background:#fff;color:#ad4b78;border:1px solid #f1b5ce}
+.bigheart{font-size:58px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.13)}}
+.card{background:#ffffffd9;border:1px solid white;border-radius:28px;padding:clamp(24px,5vw,45px);box-shadow:0 18px 50px #a94c7520}
+.letter{text-align:left;max-width:620px;margin:auto}
+.letter p{font:16px/2 Arial,sans-serif}
+.cake{font-size:100px;margin:12px}
+.candles{font-size:24px;letter-spacing:8px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}
+.memory{min-height:145px;border-radius:22px;background:linear-gradient(140deg,#ffe0ec,#fff);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:18px;border:1px solid #f8cddd}
+.memory span{font-size:38px}.memory b{font:700 13px Arial;color:#a34b72;margin-top:12px}
+.final{background:linear-gradient(150deg,#f9c5da,#fcebf2);text-align:center}
+.hidden{display:none}.reveal{animation:appear .7s ease}
+@keyframes appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+footer{font:12px Arial;color:#b77b96;margin-top:30px}
+.float{position:fixed;bottom:-40px;z-index:5;pointer-events:none;animation:up 8s linear forwards}
+@keyframes up{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+@media(max-width:420px){.gallery{grid-template-columns:1fr 1fr}.memory{min-height:125px}}
+</style></head>
+<body>
+<section class="hero" id="top">
+ <div class="wrap">
+  <div class="kicker">A little world made just for you</div>
+  <div class="bigheart">&#128151;</div>
+  <h1>Happy Birthday<br>Urwa</h1>
+  <p>Aaj ka din aam nahi&#8230; kyun ke aaj us insan ka birthday hai jiske liye ye choti si website banayi gayi hai. &#127799;</p>
+  <button onclick="document.getElementById('wish').scrollIntoView()">Aap ke liye ek surprise &#10024;</button>
+  <div style="font-size:27px;margin-top:30px">&#127800; &#127872; &#129419; &#127800;</div>
+ </div>
+</section>
+<section id="wish">
+ <div class="wrap card">
+  <div class="kicker">Chapter one &#183; A special wish</div><h2>Urwa, suno na&#8230; &#128140;</h2>
+  <p>Sab se pehle aap ko birthday bohat bohat mubarak ho! Allah kare aap ki zindagi ka har din khushi, sukoon aur kamyabi lekar aaye. Aap ki har achi khwahish poori ho aur aap ke chehre ki muskurahat hamesha qaim rahe.</p>
+  <p>Aaj ka din aap ke naam. Khub enjoy karna, khush rehna aur apna khayal rakhna. &#128149;</p>
+  <button onclick="document.getElementById('cake').scrollIntoView()">Agla surprise dekho &#127874;</button>
+ </div>
+</section>
+<section id="cake">
+ <div class="wrap card">
+  <div class="kicker">Chapter two &#183; Make a wish</div><h2>It's cake time! &#127874;</h2>
+  <div class="candles">&#128367;&#65039; &#128367;&#65039; &#128367;&#65039;</div><div class="cake">&#127874;</div>
+  <p>Apni aankhein band karo, ek pyari si wish mango aur phir candles blow karne ka imagine karo. &#10024;</p>
+  <button onclick="celebrate()">Candles blow karo &#129395;</button>
+  <p id="cakeMsg" class="hidden">Yayyy! Allah aap ki har nek dua qabool kare. Ameen! &#128151;</p>
+ </div>
+</section>
+<section id="memories">
+ <div class="wrap">
+  <div class="kicker">Chapter three &#183; Little things</div><h2>Choti choti khushiyan &#127799;</h2>
+  <p>Kuch cheezein choti hoti hain, lekin unki khushi bohat bari hoti hai.</p>
+  <div class="gallery">
+   <div class="memory"><span>&#127800;</span><b>Hamesha muskurati raho</b></div>
+   <div class="memory"><span>&#129419;</span><b>Har khwab poora ho</b></div>
+   <div class="memory"><span>&#127769;</span><b>Zindagi mein sukoon ho</b></div>
+   <div class="memory"><span>&#128157;</span><b>Har din khaas ho</b></div>
+  </div>
+  <p style="font-size:12px">Yahan baad mein apni favourite photos bhi add ki ja sakti hain.</p>
+ </div>
+</section>
+<section id="letter">
+ <div class="wrap card letter">
+  <div style="text-align:center" class="kicker">Chapter four &#183; From the heart</div>
+  <h2 style="text-align:center">Ek chota sa letter &#128151;</h2>
+  <p>Dear Urwa,</p>
+  <p>Aaj aap ke birthday par bas itna kehna hai ke aap ki khushi bohat important hai. Main dua karta hoon ke Allah aap ko har mushkil se asani ki taraf le jaye, aap ko achay logon ka saath de aur aap ki zindagi ko khoobsurat lamhon se bhar de.</p>
+  <p>Apni value kabhi mat bhoolna. Hamesha apne dreams ke peeche mehnat karna aur khud par yaqeen rakhna.</p>
+  <p>Once again, birthday bohat bohat mubarak! &#127801;</p>
+  <p style="text-align:right">With lots of good wishes &#128140;</p>
+ </div>
+</section>
+<section class="final" id="last">
+ <div class="wrap">
+  <div class="bigheart">&#128150;</div><div class="kicker">The final surprise</div>
+  <h2>Stay happy, Urwa!</h2>
+  <p>Allah aap ki zindagi ko hamesha roshan rakhe. Aap ka aane wala har saal khushiyon aur kamyabiyon se bhara ho. Ameen. &#129330;</p>
+  <button onclick="finalSurprise()">Last surprise kholo &#127873;</button>
+  <div id="lastMsg" class="hidden reveal card" style="margin-top:20px">
+   <h2 style="font-size:30px">You deserve all the happiness! &#128151;</h2>
+   <p>Happy Birthday once again, Urwa! &#127874;&#127800;&#129419;</p>
+  </div>
+  <footer>Made with care &#183; A birthday surprise for Urwa</footer>
+ </div>
+</section>
+<script>
+function hearts(n=24){for(let i=0;i<n;i++){let e=document.createElement('div');e.className='float';e.textContent=['&#128151;','&#128150;','&#127800;','&#10024;','&#128149;'][i%5];e.style.left=Math.random()*100+'vw';e.style.fontSize=(18+Math.random()*24)+'px';e.style.animationDelay=Math.random()*2+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),9500)}}
+function celebrate(){document.getElementById('cakeMsg').classList.remove('hidden');document.getElementById('cakeMsg').classList.add('reveal');hearts(35)}
+function finalSurprise(){document.getElementById('lastMsg').classList.remove('hidden');hearts(45)}
+hearts(12);
+</script></body></html>
